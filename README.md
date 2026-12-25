@@ -4,7 +4,7 @@ We build AI-powered SaaS platforms, browser extensions, and automation tools for
 
 ### 🚀 Our Live & Upcoming Products
 * **[TubVox](https://tubvox.com)** — Real-time YouTube voice translation & AI dubbing platform (Chrome Extension & Web App).
-  * 🧩 **[TubVox AI — Chrome Web Store](CHROME_WEB_STORE_LINKI)** — Official Chrome extension for real-time YouTube voice translation and dubbing.
+  * 🧩 **[TubVox AI — Chrome Web Store](https://chromewebstore.google.com/detail/fbhkpangbmmldjhehhfnohiabhmmkdha)** — Official Chrome extension for real-time YouTube voice translation and dubbing.
 * **[DriveBundle](https://drivebundle.com)** — Google Drive organizer and secure file-bundling SaaS tailored for digital product sellers.
 * **[Raveyo](https://raveyo.com)** — AI-powered Etsy listing factory for 3D printable and digital products.
 * **[Vidyox](https://vidyox.com)** — Cross-platform media and high-performance streaming platform & player.
